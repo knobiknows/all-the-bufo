@@ -34,6 +34,7 @@
 | bufo-10-4.png | ![bufo-10-4.png](all-the-bufo/bufo-10-4.png) |
 | bufo-10.png | ![bufo-10.png](all-the-bufo/bufo-10.png) |
 | bufo-2022.png | ![bufo-2022.png](all-the-bufo/bufo-2022.png) |
+| bufo-6-7.gif | ![bufo-6-7.gif](all-the-bufo/bufo-6-7.gif) |
 | bufo-accepts-a-popsicle.png | ![bufo-accepts-a-popsicle.png](all-the-bufo/bufo-accepts-a-popsicle.png) |
 | bufo-achieving-coding-flow.png | ![bufo-achieving-coding-flow.png](all-the-bufo/bufo-achieving-coding-flow.png) |
 | bufo-ack.png | ![bufo-ack.png](all-the-bufo/bufo-ack.png) |
