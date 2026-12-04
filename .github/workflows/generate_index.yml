@@ -1,0 +1,34 @@
+name: Generate Index (Manual)
+
+on:
+  workflow_dispatch: # Adds a manual "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write # Allows the workflow to commit the updated index back to your repo
+
+jobs:
+  build-index:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      # Uncomment the two lines below if your script needs packages from requirements.txt
+      # - name: Install dependencies
+      #   run: pip install -r requirements.txt
+
+      - name: Run generate-index script
+        run: python3 scripts/generate-index.py
+
+      - name: Commit and push updated files
+        run: |
+          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add -A
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update generated index" && git push)
