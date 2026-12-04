@@ -42,6 +42,7 @@
 | bufo-adding-bugs-to-the-code.gif | ![bufo-adding-bugs-to-the-code.gif](all-the-bufo/bufo-adding-bugs-to-the-code.gif) |
 | bufo-adidas.png | ![bufo-adidas.png](all-the-bufo/bufo-adidas.png) |
 | bufo-ages-rapidly-in-the-void.png | ![bufo-ages-rapidly-in-the-void.png](all-the-bufo/bufo-ages-rapidly-in-the-void.png) |
+| bufo-ai-pilled.gif | ![bufo-ai-pilled.gif](all-the-bufo/bufo-ai-pilled.gif) |
 | bufo-aight-imma-head-out.gif | ![bufo-aight-imma-head-out.gif](all-the-bufo/bufo-aight-imma-head-out.gif) |
 | bufo-airpods.png | ![bufo-airpods.png](all-the-bufo/bufo-airpods.png) |
 | bufo-alarma.gif | ![bufo-alarma.gif](all-the-bufo/bufo-alarma.gif) |
@@ -77,6 +78,7 @@
 | bufo-asks-politely-to-stop.png | ![bufo-asks-politely-to-stop.png](all-the-bufo/bufo-asks-politely-to-stop.png) |
 | bufo-assists-with-the-landing.gif | ![bufo-assists-with-the-landing.gif](all-the-bufo/bufo-assists-with-the-landing.gif) |
 | bufo-atc.png | ![bufo-atc.png](all-the-bufo/bufo-atc.png) |
+| bufo-atmospheric-river.gif | ![bufo-atmospheric-river.gif](all-the-bufo/bufo-atmospheric-river.gif) |
 | bufo-away.png | ![bufo-away.png](all-the-bufo/bufo-away.png) |
 | bufo-awkward-smile-nod.gif | ![bufo-awkward-smile-nod.gif](all-the-bufo/bufo-awkward-smile-nod.gif) |
 | bufo-awkward-smile.png | ![bufo-awkward-smile.png](all-the-bufo/bufo-awkward-smile.png) |
@@ -384,6 +386,7 @@
 | bufo-excited.gif | ![bufo-excited.gif](all-the-bufo/bufo-excited.gif) |
 | bufo-existential-dread-sets-in.gif | ![bufo-existential-dread-sets-in.gif](all-the-bufo/bufo-existential-dread-sets-in.gif) |
 | bufo-exit.gif | ![bufo-exit.gif](all-the-bufo/bufo-exit.gif) |
+| bufo-expeditiously-upgrades-digital-infrastructure.png | ![bufo-expeditiously-upgrades-digital-infrastructure.png](all-the-bufo/bufo-expeditiously-upgrades-digital-infrastructure.png) |
 | bufo-experiences-euneirophrenia.png | ![bufo-experiences-euneirophrenia.png](all-the-bufo/bufo-experiences-euneirophrenia.png) |
 | bufo-extra-cool.gif | ![bufo-extra-cool.gif](all-the-bufo/bufo-extra-cool.gif) |
 | bufo-eye-twitch.gif | ![bufo-eye-twitch.gif](all-the-bufo/bufo-eye-twitch.gif) |
@@ -803,6 +806,7 @@
 | bufo-morning-starbucks.png | ![bufo-morning-starbucks.png](all-the-bufo/bufo-morning-starbucks.png) |
 | bufo-morning-sun.png | ![bufo-morning-sun.png](all-the-bufo/bufo-morning-sun.png) |
 | bufo-morning.png | ![bufo-morning.png](all-the-bufo/bufo-morning.png) |
+| bufo-mourns-elliptic-curves.png | ![bufo-mourns-elliptic-curves.png](all-the-bufo/bufo-mourns-elliptic-curves.png) |
 | bufo-mrtayto.png | ![bufo-mrtayto.png](all-the-bufo/bufo-mrtayto.png) |
 | bufo-mushroom.png | ![bufo-mushroom.png](all-the-bufo/bufo-mushroom.png) |
 | bufo-mustache.png | ![bufo-mustache.png](all-the-bufo/bufo-mustache.png) |
@@ -1125,6 +1129,7 @@
 | bufo-pretends-to-have-authority.png | ![bufo-pretends-to-have-authority.png](all-the-bufo/bufo-pretends-to-have-authority.png) |
 | bufo-pretty-dang-sad.png | ![bufo-pretty-dang-sad.png](all-the-bufo/bufo-pretty-dang-sad.png) |
 | bufo-pride.gif | ![bufo-pride.gif](all-the-bufo/bufo-pride.gif) |
+| bufo-proceeding-in-an-orderly-fashion-but-with-great-urgency.gif | ![bufo-proceeding-in-an-orderly-fashion-but-with-great-urgency.gif](all-the-bufo/bufo-proceeding-in-an-orderly-fashion-but-with-great-urgency.gif) |
 | bufo-protected-by-god.png | ![bufo-protected-by-god.png](all-the-bufo/bufo-protected-by-god.png) |
 | bufo-psychic.png | ![bufo-psychic.png](all-the-bufo/bufo-psychic.png) |
 | bufo-pumpkin-head.png | ![bufo-pumpkin-head.png](all-the-bufo/bufo-pumpkin-head.png) |
@@ -1133,6 +1138,7 @@
 | bufo-pushes-to-prod.gif | ![bufo-pushes-to-prod.gif](all-the-bufo/bufo-pushes-to-prod.gif) |
 | bufo-put-on-active-noise-cancelling-headphones-but-can-still-hear-you.png | ![bufo-put-on-active-noise-cancelling-headphones-but-can-still-hear-you.png](all-the-bufo/bufo-put-on-active-noise-cancelling-headphones-but-can-still-hear-you.png) |
 | bufo-quadruple-vaccinated.png | ![bufo-quadruple-vaccinated.png](all-the-bufo/bufo-quadruple-vaccinated.png) |
+| bufo-qubit-superposition-of-fine-and-not-fine.gif | ![bufo-qubit-superposition-of-fine-and-not-fine.gif](all-the-bufo/bufo-qubit-superposition-of-fine-and-not-fine.gif) |
 | bufo-question.png | ![bufo-question.png](all-the-bufo/bufo-question.png) |
 | bufo-rad.png | ![bufo-rad.png](all-the-bufo/bufo-rad.png) |
 | bufo-rainbow-moustache.png | ![bufo-rainbow-moustache.png](all-the-bufo/bufo-rainbow-moustache.png) |
@@ -1172,6 +1178,7 @@
 | bufo-rolling-out.png | ![bufo-rolling-out.png](all-the-bufo/bufo-rolling-out.png) |
 | bufo-rose.png | ![bufo-rose.png](all-the-bufo/bufo-rose.png) |
 | bufo-ross.png | ![bufo-ross.png](all-the-bufo/bufo-ross.png) |
+| bufo-rotates-keys-forever.gif | ![bufo-rotates-keys-forever.gif](all-the-bufo/bufo-rotates-keys-forever.gif) |
 | bufo-royalty-sparkle.gif | ![bufo-royalty-sparkle.gif](all-the-bufo/bufo-royalty-sparkle.gif) |
 | bufo-royalty.png | ![bufo-royalty.png](all-the-bufo/bufo-royalty.png) |
 | bufo-rude.png | ![bufo-rude.png](all-the-bufo/bufo-rude.png) |
@@ -1362,6 +1369,7 @@
 | bufo-the-osha-compliant-builder.png | ![bufo-the-osha-compliant-builder.png](all-the-bufo/bufo-the-osha-compliant-builder.png) |
 | bufo-think.png | ![bufo-think.png](all-the-bufo/bufo-think.png) |
 | bufo-thinking-about-holidays.png | ![bufo-thinking-about-holidays.png](all-the-bufo/bufo-thinking-about-holidays.png) |
+| bufo-thinking-intensifies.gif | ![bufo-thinking-intensifies.gif](all-the-bufo/bufo-thinking-intensifies.gif) |
 | bufo-thinking.png | ![bufo-thinking.png](all-the-bufo/bufo-thinking.png) |
 | bufo-thinks-about-a11y.png | ![bufo-thinks-about-a11y.png](all-the-bufo/bufo-thinks-about-a11y.png) |
 | bufo-thinks-about-azure-front-door-intensifies.gif | ![bufo-thinks-about-azure-front-door-intensifies.gif](all-the-bufo/bufo-thinks-about-azure-front-door-intensifies.gif) |
@@ -1465,6 +1473,7 @@
 | bufo-waddle.gif | ![bufo-waddle.gif](all-the-bufo/bufo-waddle.gif) |
 | bufo-waiting-for-aws-to-deep-archive-our-data.png | ![bufo-waiting-for-aws-to-deep-archive-our-data.png](all-the-bufo/bufo-waiting-for-aws-to-deep-archive-our-data.png) |
 | bufo-waiting-for-azure.png | ![bufo-waiting-for-azure.png](all-the-bufo/bufo-waiting-for-azure.png) |
+| bufo-waiting.png | ![bufo-waiting.png](all-the-bufo/bufo-waiting.png) |
 | bufo-waits-in-queue.png | ![bufo-waits-in-queue.png](all-the-bufo/bufo-waits-in-queue.png) |
 | bufo-waldo.png | ![bufo-waldo.png](all-the-bufo/bufo-waldo.png) |
 | bufo-walk-away.gif | ![bufo-walk-away.gif](all-the-bufo/bufo-walk-away.gif) |
