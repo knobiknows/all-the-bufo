@@ -386,7 +386,6 @@
 | bufo-excited.gif | ![bufo-excited.gif](all-the-bufo/bufo-excited.gif) |
 | bufo-existential-dread-sets-in.gif | ![bufo-existential-dread-sets-in.gif](all-the-bufo/bufo-existential-dread-sets-in.gif) |
 | bufo-exit.gif | ![bufo-exit.gif](all-the-bufo/bufo-exit.gif) |
-| bufo-expeditiously-upgrades-digital-infrastructure.png | ![bufo-expeditiously-upgrades-digital-infrastructure.png](all-the-bufo/bufo-expeditiously-upgrades-digital-infrastructure.png) |
 | bufo-experiences-euneirophrenia.png | ![bufo-experiences-euneirophrenia.png](all-the-bufo/bufo-experiences-euneirophrenia.png) |
 | bufo-extra-cool.gif | ![bufo-extra-cool.gif](all-the-bufo/bufo-extra-cool.gif) |
 | bufo-eye-twitch.gif | ![bufo-eye-twitch.gif](all-the-bufo/bufo-eye-twitch.gif) |
