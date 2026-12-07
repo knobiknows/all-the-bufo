@@ -1461,6 +1461,7 @@
 | bufo-vaccinated.png | ![bufo-vaccinated.png](all-the-bufo/bufo-vaccinated.png) |
 | bufo-vaccinates-you.png | ![bufo-vaccinates-you.png](all-the-bufo/bufo-vaccinates-you.png) |
 | bufo-vampire.png | ![bufo-vampire.png](all-the-bufo/bufo-vampire.png) |
+| bufo-viking.png | ![bufo-viking.png](all-the-bufo/bufo-viking.png) |
 | bufo-venom.png | ![bufo-venom.png](all-the-bufo/bufo-venom.png) |
 | bufo-ventilator.png | ![bufo-ventilator.png](all-the-bufo/bufo-ventilator.png) |
 | bufo-very-angry-intesifies.gif | ![bufo-very-angry-intesifies.gif](all-the-bufo/bufo-very-angry-intesifies.gif) |
