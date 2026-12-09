@@ -1289,6 +1289,7 @@
 | bufo-stars-in-a-old-timey-talkie.png | ![bufo-stars-in-a-old-timey-talkie.png](all-the-bufo/bufo-stars-in-a-old-timey-talkie.png) |
 | bufo-starstruck.png | ![bufo-starstruck.png](all-the-bufo/bufo-starstruck.png) |
 | bufo-stay-puft-marshmallow.png | ![bufo-stay-puft-marshmallow.png](all-the-bufo/bufo-stay-puft-marshmallow.png) |
+| bufo-steals-christmas.png | ![bufo-steals-christmas.png](all-the-bufo/bufo-steals-christmas.png) |
 | bufo-steals-your-thunder.png | ![bufo-steals-your-thunder.png](all-the-bufo/bufo-steals-your-thunder.png) |
 | bufo-stick-reverse.gif | ![bufo-stick-reverse.gif](all-the-bufo/bufo-stick-reverse.gif) |
 | bufo-stick.gif | ![bufo-stick.gif](all-the-bufo/bufo-stick.gif) |
@@ -1344,6 +1345,7 @@
 | bufo-takes-yubikey.png | ![bufo-takes-yubikey.png](all-the-bufo/bufo-takes-yubikey.png) |
 | bufo-takes-zoom.png | ![bufo-takes-zoom.png](all-the-bufo/bufo-takes-zoom.png) |
 | bufo-talks-to-brick-wall.gif | ![bufo-talks-to-brick-wall.gif](all-the-bufo/bufo-talks-to-brick-wall.gif) |
+| bufo-tangled-in-christmas-lights.png | ![bufo-tangled-in-christmas-lights.png](all-the-bufo/bufo-tangled-in-christmas-lights.png) |
 | bufo-tapioca-pearl.png | ![bufo-tapioca-pearl.png](all-the-bufo/bufo-tapioca-pearl.png) |
 | bufo-tea.png | ![bufo-tea.png](all-the-bufo/bufo-tea.png) |
 | bufo-teal.png | ![bufo-teal.png](all-the-bufo/bufo-teal.png) |
@@ -1447,6 +1449,7 @@
 | bufo-u-dead.png | ![bufo-u-dead.png](all-the-bufo/bufo-u-dead.png) |
 | bufo-ufo.png | ![bufo-ufo.png](all-the-bufo/bufo-ufo.png) |
 | bufo-ugh.png | ![bufo-ugh.png](all-the-bufo/bufo-ugh.png) |
+| bufo-ugly-sweater-cocoa.png | ![bufo-ugly-sweater-cocoa.png](all-the-bufo/bufo-ugly-sweater-cocoa.png) |
 | bufo-uh-okay-i-guess-so.png | ![bufo-uh-okay-i-guess-so.png](all-the-bufo/bufo-uh-okay-i-guess-so.png) |
 | bufo-uhhh.png | ![bufo-uhhh.png](all-the-bufo/bufo-uhhh.png) |
 | bufo-underpaid-postage-at-usps-and-now-they're-coming-after-him-for-the-money-he-owes.png | ![bufo-underpaid-postage-at-usps-and-now-they're-coming-after-him-for-the-money-he-owes.png](all-the-bufo/bufo-underpaid-postage-at-usps-and-now-they're-coming-after-him-for-the-money-he-owes.png) |
@@ -1461,13 +1464,13 @@
 | bufo-vaccinated.png | ![bufo-vaccinated.png](all-the-bufo/bufo-vaccinated.png) |
 | bufo-vaccinates-you.png | ![bufo-vaccinates-you.png](all-the-bufo/bufo-vaccinates-you.png) |
 | bufo-vampire.png | ![bufo-vampire.png](all-the-bufo/bufo-vampire.png) |
-| bufo-viking.png | ![bufo-viking.png](all-the-bufo/bufo-viking.png) |
 | bufo-venom.png | ![bufo-venom.png](all-the-bufo/bufo-venom.png) |
 | bufo-ventilator.png | ![bufo-ventilator.png](all-the-bufo/bufo-ventilator.png) |
 | bufo-very-angry-intesifies.gif | ![bufo-very-angry-intesifies.gif](all-the-bufo/bufo-very-angry-intesifies.gif) |
 | bufo-very-angry.png | ![bufo-very-angry.png](all-the-bufo/bufo-very-angry.png) |
 | bufo-vibe-dance.gif | ![bufo-vibe-dance.gif](all-the-bufo/bufo-vibe-dance.gif) |
 | bufo-vibe.gif | ![bufo-vibe.gif](all-the-bufo/bufo-vibe.gif) |
+| bufo-viking.png | ![bufo-viking.png](all-the-bufo/bufo-viking.png) |
 | bufo-vomit.png | ![bufo-vomit.png](all-the-bufo/bufo-vomit.png) |
 | bufo-voted.png | ![bufo-voted.png](all-the-bufo/bufo-voted.png) |
 | bufo-waddle.gif | ![bufo-waddle.gif](all-the-bufo/bufo-waddle.gif) |
@@ -1621,6 +1624,7 @@
 | get-in-lets-bufo.png | ![get-in-lets-bufo.png](all-the-bufo/get-in-lets-bufo.png) |
 | get-out-of-bufos-swamp.png | ![get-out-of-bufos-swamp.png](all-the-bufo/get-out-of-bufos-swamp.png) |
 | ghost-bufo-of-future-past-is-disappointed-in-your-lack-of-foresight.png | ![ghost-bufo-of-future-past-is-disappointed-in-your-lack-of-foresight.png](all-the-bufo/ghost-bufo-of-future-past-is-disappointed-in-your-lack-of-foresight.png) |
+| gingerbufo.png | ![gingerbufo.png](all-the-bufo/gingerbufo.png) |
 | gold-bufo.png | ![gold-bufo.png](all-the-bufo/gold-bufo.png) |
 | good-news-bufo-offers-suppository.png | ![good-news-bufo-offers-suppository.png](all-the-bufo/good-news-bufo-offers-suppository.png) |
 | google-sheet-bufo.jpg | ![google-sheet-bufo.jpg](all-the-bufo/google-sheet-bufo.jpg) |
