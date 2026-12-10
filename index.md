@@ -765,6 +765,7 @@
 | bufo-loves-ruby.png | ![bufo-loves-ruby.png](all-the-bufo/bufo-loves-ruby.png) |
 | bufo-loves-the-lightning.png | ![bufo-loves-the-lightning.png](all-the-bufo/bufo-loves-the-lightning.png) |
 | bufo-loves-this-song.png | ![bufo-loves-this-song.png](all-the-bufo/bufo-loves-this-song.png) |
+| bufo-loves-types.png | ![bufo-loves-types.png](all-the-bufo/bufo-loves-types.png) |
 | bufo-luigi.png | ![bufo-luigi.png](all-the-bufo/bufo-luigi.png) |
 | bufo-lunch.png | ![bufo-lunch.png](all-the-bufo/bufo-lunch.png) |
 | bufo-lurk-delurk.gif | ![bufo-lurk-delurk.gif](all-the-bufo/bufo-lurk-delurk.gif) |
