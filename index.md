@@ -384,6 +384,7 @@
 | bufo-evil.png | ![bufo-evil.png](all-the-bufo/bufo-evil.png) |
 | bufo-excited-but-sad.png | ![bufo-excited-but-sad.png](all-the-bufo/bufo-excited-but-sad.png) |
 | bufo-excited.gif | ![bufo-excited.gif](all-the-bufo/bufo-excited.gif) |
+| bufo-exclamation.png | ![bufo-exclamation.png](all-the-bufo/bufo-exclamation.png) |
 | bufo-existential-dread-sets-in.gif | ![bufo-existential-dread-sets-in.gif](all-the-bufo/bufo-existential-dread-sets-in.gif) |
 | bufo-exit.gif | ![bufo-exit.gif](all-the-bufo/bufo-exit.gif) |
 | bufo-experiences-euneirophrenia.png | ![bufo-experiences-euneirophrenia.png](all-the-bufo/bufo-experiences-euneirophrenia.png) |
@@ -446,6 +447,7 @@
 | bufo-futbol.gif | ![bufo-futbol.gif](all-the-bufo/bufo-futbol.gif) |
 | bufo-futbol.png | ![bufo-futbol.png](all-the-bufo/bufo-futbol.png) |
 | bufo-fußball.png | ![bufo-fußball.png](all-the-bufo/bufo-fußball.png) |
+| bufo-fyi.png | ![bufo-fyi.png](all-the-bufo/bufo-fyi.png) |
 | bufo-gamer.png | ![bufo-gamer.png](all-the-bufo/bufo-gamer.png) |
 | bufo-gaming.png | ![bufo-gaming.png](all-the-bufo/bufo-gaming.png) |
 | bufo-gandalf-has-seen-things.png | ![bufo-gandalf-has-seen-things.png](all-the-bufo/bufo-gandalf-has-seen-things.png) |
