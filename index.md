@@ -62,6 +62,7 @@
 | bufo-angry.gif | ![bufo-angry.gif](all-the-bufo/bufo-angry.gif) |
 | bufo-angryandfrozen.png | ![bufo-angryandfrozen.png](all-the-bufo/bufo-angryandfrozen.png) |
 | bufo-anime-glasses.png | ![bufo-anime-glasses.png](all-the-bufo/bufo-anime-glasses.png) |
+| bufo-ant-man.png | ![bufo-ant-man.png](all-the-bufo/bufo-ant-man.png) |
 | bufo-appears.gif | ![bufo-appears.gif](all-the-bufo/bufo-appears.gif) |
 | bufo-apple.png | ![bufo-apple.png](all-the-bufo/bufo-apple.png) |
 | bufo-appreciates-jwst-pillars-of-creation.png | ![bufo-appreciates-jwst-pillars-of-creation.png](all-the-bufo/bufo-appreciates-jwst-pillars-of-creation.png) |
@@ -121,6 +122,7 @@
 | bufo-birthday-but-not-particularly-happy.png | ![bufo-birthday-but-not-particularly-happy.png](all-the-bufo/bufo-birthday-but-not-particularly-happy.png) |
 | bufo-black-history.png | ![bufo-black-history.png](all-the-bufo/bufo-black-history.png) |
 | bufo-black-tea.png | ![bufo-black-tea.png](all-the-bufo/bufo-black-tea.png) |
+| bufo-black-widow.png | ![bufo-black-widow.png](all-the-bufo/bufo-black-widow.png) |
 | bufo-blank-stare.png | ![bufo-blank-stare.png](all-the-bufo/bufo-blank-stare.png) |
 | bufo-blank-stare_0_0.png | ![bufo-blank-stare_0_0.png](all-the-bufo/bufo-blank-stare_0_0.png) |
 | bufo-blank-stare_0_1.png | ![bufo-blank-stare_0_1.png](all-the-bufo/bufo-blank-stare_0_1.png) |
@@ -202,6 +204,9 @@
 | bufo-cant-take-it-anymore.png | ![bufo-cant-take-it-anymore.png](all-the-bufo/bufo-cant-take-it-anymore.png) |
 | bufo-cantelope.png | ![bufo-cantelope.png](all-the-bufo/bufo-cantelope.png) |
 | bufo-capri-sun.png | ![bufo-capri-sun.png](all-the-bufo/bufo-capri-sun.png) |
+| bufo-captain-america-sam-wilson.png | ![bufo-captain-america-sam-wilson.png](all-the-bufo/bufo-captain-america-sam-wilson.png) |
+| bufo-captain-america.png | ![bufo-captain-america.png](all-the-bufo/bufo-captain-america.png) |
+| bufo-captain-marvel.png | ![bufo-captain-marvel.png](all-the-bufo/bufo-captain-marvel.png) |
 | bufo-captain-obvious.png | ![bufo-captain-obvious.png](all-the-bufo/bufo-captain-obvious.png) |
 | bufo-caribou.png | ![bufo-caribou.png](all-the-bufo/bufo-caribou.png) |
 | bufo-carnage.png | ![bufo-carnage.png](all-the-bufo/bufo-carnage.png) |
@@ -326,6 +331,7 @@
 | bufo-ditto.png | ![bufo-ditto.png](all-the-bufo/bufo-ditto.png) |
 | bufo-dizzy.gif | ![bufo-dizzy.gif](all-the-bufo/bufo-dizzy.gif) |
 | bufo-do-not-panic.png | ![bufo-do-not-panic.png](all-the-bufo/bufo-do-not-panic.png) |
+| bufo-doctor-strange.png | ![bufo-doctor-strange.png](all-the-bufo/bufo-doctor-strange.png) |
 | bufo-dodge.png | ![bufo-dodge.png](all-the-bufo/bufo-dodge.png) |
 | bufo-doesnt-believe-you.png | ![bufo-doesnt-believe-you.png](all-the-bufo/bufo-doesnt-believe-you.png) |
 | bufo-doesnt-understand-how-this-meeting-isnt-an-email.jpg | ![bufo-doesnt-understand-how-this-meeting-isnt-an-email.jpg](all-the-bufo/bufo-doesnt-understand-how-this-meeting-isnt-an-email.jpg) |
@@ -397,6 +403,7 @@
 | bufo-facepalm.png | ![bufo-facepalm.png](all-the-bufo/bufo-facepalm.png) |
 | bufo-failed-the-load-test.png | ![bufo-failed-the-load-test.png](all-the-bufo/bufo-failed-the-load-test.png) |
 | bufo-fails-the-vibe-check.png | ![bufo-fails-the-vibe-check.png](all-the-bufo/bufo-fails-the-vibe-check.png) |
+| bufo-falcon-joaquin-torres.png | ![bufo-falcon-joaquin-torres.png](all-the-bufo/bufo-falcon-joaquin-torres.png) |
 | bufo-fancy-tea.png | ![bufo-fancy-tea.png](all-the-bufo/bufo-fancy-tea.png) |
 | bufo-farmer.png | ![bufo-farmer.png](all-the-bufo/bufo-farmer.png) |
 | bufo-fastest-rubber-stamp-in-the-west.png | ![bufo-fastest-rubber-stamp-in-the-west.png](all-the-bufo/bufo-fastest-rubber-stamp-in-the-west.png) |
@@ -547,6 +554,7 @@
 | bufo-has-thread-for-guts.png | ![bufo-has-thread-for-guts.png](all-the-bufo/bufo-has-thread-for-guts.png) |
 | bufo-hasnt-worked-a-full-week-so-far-this-year.png | ![bufo-hasnt-worked-a-full-week-so-far-this-year.png](all-the-bufo/bufo-hasnt-worked-a-full-week-so-far-this-year.png) |
 | bufo-hat.png | ![bufo-hat.png](all-the-bufo/bufo-hat.png) |
+| bufo-hawkeye.png | ![bufo-hawkeye.png](all-the-bufo/bufo-hawkeye.png) |
 | bufo-hazmat.png | ![bufo-hazmat.png](all-the-bufo/bufo-hazmat.png) |
 | bufo-headbang.gif | ![bufo-headbang.gif](all-the-bufo/bufo-headbang.gif) |
 | bufo-headphones.png | ![bufo-headphones.png](all-the-bufo/bufo-headphones.png) |
@@ -582,6 +590,7 @@
 | bufo-huffing.png | ![bufo-huffing.png](all-the-bufo/bufo-huffing.png) |
 | bufo-hug.png | ![bufo-hug.png](all-the-bufo/bufo-hug.png) |
 | bufo-hugs-moo-deng.png | ![bufo-hugs-moo-deng.png](all-the-bufo/bufo-hugs-moo-deng.png) |
+| bufo-hulk.png | ![bufo-hulk.png](all-the-bufo/bufo-hulk.png) |
 | bufo-hype.gif | ![bufo-hype.gif](all-the-bufo/bufo-hype.gif) |
 | bufo-hypno.gif | ![bufo-hypno.gif](all-the-bufo/bufo-hypno.gif) |
 | bufo-i-just-love-it-so-much.png | ![bufo-i-just-love-it-so-much.png](all-the-bufo/bufo-i-just-love-it-so-much.png) |
@@ -606,6 +615,7 @@
 | bufo-investigates.png | ![bufo-investigates.png](all-the-bufo/bufo-investigates.png) |
 | bufo-iphone.png | ![bufo-iphone.png](all-the-bufo/bufo-iphone.png) |
 | bufo-irl.png | ![bufo-irl.png](all-the-bufo/bufo-irl.png) |
+| bufo-iron-man.png | ![bufo-iron-man.png](all-the-bufo/bufo-iron-man.png) |
 | bufo-iron-throne.png | ![bufo-iron-throne.png](all-the-bufo/bufo-iron-throne.png) |
 | bufo-ironside.png | ![bufo-ironside.png](all-the-bufo/bufo-ironside.png) |
 | bufo-is-a-little-worried-but-still-trying-to-be-supportive.png | ![bufo-is-a-little-worried-but-still-trying-to-be-supportive.png](all-the-bufo/bufo-is-a-little-worried-but-still-trying-to-be-supportive.png) |
@@ -813,9 +823,11 @@
 | bufo-mushroom.png | ![bufo-mushroom.png](all-the-bufo/bufo-mushroom.png) |
 | bufo-mustache.png | ![bufo-mustache.png](all-the-bufo/bufo-mustache.png) |
 | bufo-my-pho.png | ![bufo-my-pho.png](all-the-bufo/bufo-my-pho.png) |
+| bufo-mysterio.png | ![bufo-mysterio.png](all-the-bufo/bufo-mysterio.png) |
 | bufo-nah.png | ![bufo-nah.png](all-the-bufo/bufo-nah.png) |
 | bufo-naked.png | ![bufo-naked.png](all-the-bufo/bufo-naked.png) |
 | bufo-naptime.png | ![bufo-naptime.png](all-the-bufo/bufo-naptime.png) |
+| bufo-nebula.png | ![bufo-nebula.png](all-the-bufo/bufo-nebula.png) |
 | bufo-needs-2fa-but-lost-his-phone.png | ![bufo-needs-2fa-but-lost-his-phone.png](all-the-bufo/bufo-needs-2fa-but-lost-his-phone.png) |
 | bufo-needs-some-hot-tea-to-process-this-news.png | ![bufo-needs-some-hot-tea-to-process-this-news.png](all-the-bufo/bufo-needs-some-hot-tea-to-process-this-news.png) |
 | bufo-needs-to-vent.png | ![bufo-needs-to-vent.png](all-the-bufo/bufo-needs-to-vent.png) |
@@ -1171,6 +1183,7 @@
 | bufo-rip.png | ![bufo-rip.png](all-the-bufo/bufo-rip.png) |
 | bufo-roasted.png | ![bufo-roasted.png](all-the-bufo/bufo-roasted.png) |
 | bufo-robs-you.gif | ![bufo-robs-you.gif](all-the-bufo/bufo-robs-you.gif) |
+| bufo-rocket-raccoon.png | ![bufo-rocket-raccoon.png](all-the-bufo/bufo-rocket-raccoon.png) |
 | bufo-rocket.png | ![bufo-rocket.png](all-the-bufo/bufo-rocket.png) |
 | bufo-rofl.png | ![bufo-rofl.png](all-the-bufo/bufo-rofl.png) |
 | bufo-roll-fast.gif | ![bufo-roll-fast.gif](all-the-bufo/bufo-roll-fast.gif) |
@@ -1203,6 +1216,7 @@
 | bufo-santa.png | ![bufo-santa.png](all-the-bufo/bufo-santa.png) |
 | bufo-saves-hyrule.png | ![bufo-saves-hyrule.png](all-the-bufo/bufo-saves-hyrule.png) |
 | bufo-says-good-morning-to-test-the-waters.png | ![bufo-says-good-morning-to-test-the-waters.png](all-the-bufo/bufo-says-good-morning-to-test-the-waters.png) |
+| bufo-scarlet-witch.png | ![bufo-scarlet-witch.png](all-the-bufo/bufo-scarlet-witch.png) |
 | bufo-scheduled.png | ![bufo-scheduled.png](all-the-bufo/bufo-scheduled.png) |
 | bufo-science-intensifies.gif | ![bufo-science-intensifies.gif](all-the-bufo/bufo-science-intensifies.gif) |
 | bufo-science.png | ![bufo-science.png](all-the-bufo/bufo-science.png) |
@@ -1219,6 +1233,7 @@
 | bufo-shaking-eyes.gif | ![bufo-shaking-eyes.gif](all-the-bufo/bufo-shaking-eyes.gif) |
 | bufo-shaking-head.gif | ![bufo-shaking-head.gif](all-the-bufo/bufo-shaking-head.gif) |
 | bufo-shame.png | ![bufo-shame.png](all-the-bufo/bufo-shame.png) |
+| bufo-shang-chi.png | ![bufo-shang-chi.png](all-the-bufo/bufo-shang-chi.png) |
 | bufo-shares-his-banana.png | ![bufo-shares-his-banana.png](all-the-bufo/bufo-shares-his-banana.png) |
 | bufo-sheesh.png | ![bufo-sheesh.png](all-the-bufo/bufo-sheesh.png) |
 | bufo-shh-barking-puppy.png | ![bufo-shh-barking-puppy.png](all-the-bufo/bufo-shh-barking-puppy.png) |
@@ -1274,6 +1289,7 @@
 | bufo-softball.png | ![bufo-softball.png](all-the-bufo/bufo-softball.png) |
 | bufo-sombrero.png | ![bufo-sombrero.png](all-the-bufo/bufo-sombrero.png) |
 | bufo-speaking-math.png | ![bufo-speaking-math.png](all-the-bufo/bufo-speaking-math.png) |
+| bufo-spider-man.png | ![bufo-spider-man.png](all-the-bufo/bufo-spider-man.png) |
 | bufo-spider.png | ![bufo-spider.png](all-the-bufo/bufo-spider.png) |
 | bufo-spit.png | ![bufo-spit.png](all-the-bufo/bufo-spit.png) |
 | bufo-spooky-szn.png | ![bufo-spooky-szn.png](all-the-bufo/bufo-spooky-szn.png) |
@@ -1366,6 +1382,7 @@
 | bufo-thanks-you-for-your-service.png | ![bufo-thanks-you-for-your-service.png](all-the-bufo/bufo-thanks-you-for-your-service.png) |
 | bufo-thanks.png | ![bufo-thanks.png](all-the-bufo/bufo-thanks.png) |
 | bufo-thanksgiving.png | ![bufo-thanksgiving.png](all-the-bufo/bufo-thanksgiving.png) |
+| bufo-thanos-armored.png | ![bufo-thanos-armored.png](all-the-bufo/bufo-thanos-armored.png) |
 | bufo-thanos.png | ![bufo-thanos.png](all-the-bufo/bufo-thanos.png) |
 | bufo-thats-a-knee-slapper.png | ![bufo-thats-a-knee-slapper.png](all-the-bufo/bufo-thats-a-knee-slapper.png) |
 | bufo-the-builder.png | ![bufo-the-builder.png](all-the-bufo/bufo-the-builder.png) |
@@ -1406,6 +1423,7 @@
 | bufo-this2.png | ![bufo-this2.png](all-the-bufo/bufo-this2.png) |
 | bufo-thonk.png | ![bufo-thonk.png](all-the-bufo/bufo-thonk.png) |
 | bufo-thonks-from-the-void.png | ![bufo-thonks-from-the-void.png](all-the-bufo/bufo-thonks-from-the-void.png) |
+| bufo-thor.png | ![bufo-thor.png](all-the-bufo/bufo-thor.png) |
 | bufo-threatens-to-hit-you-with-the-chancla-and-he-means-it.png | ![bufo-threatens-to-hit-you-with-the-chancla-and-he-means-it.png](all-the-bufo/bufo-threatens-to-hit-you-with-the-chancla-and-he-means-it.png) |
 | bufo-threatens-to-thwack-you-with-a-slipper-and-he-means-it.png | ![bufo-threatens-to-thwack-you-with-a-slipper-and-he-means-it.png](all-the-bufo/bufo-threatens-to-thwack-you-with-a-slipper-and-he-means-it.png) |
 | bufo-throws-brick.gif | ![bufo-throws-brick.gif](all-the-bufo/bufo-throws-brick.gif) |
@@ -1474,6 +1492,7 @@
 | bufo-vibe-dance.gif | ![bufo-vibe-dance.gif](all-the-bufo/bufo-vibe-dance.gif) |
 | bufo-vibe.gif | ![bufo-vibe.gif](all-the-bufo/bufo-vibe.gif) |
 | bufo-viking.png | ![bufo-viking.png](all-the-bufo/bufo-viking.png) |
+| bufo-vision.png | ![bufo-vision.png](all-the-bufo/bufo-vision.png) |
 | bufo-vomit.png | ![bufo-vomit.png](all-the-bufo/bufo-vomit.png) |
 | bufo-voted.png | ![bufo-voted.png](all-the-bufo/bufo-voted.png) |
 | bufo-waddle.gif | ![bufo-waddle.gif](all-the-bufo/bufo-waddle.gif) |
@@ -1490,6 +1509,7 @@
 | bufo-wants-to-return-his-vacuum-that-he-bought-at-costco-four-years-ago-for-a-full-refund.png | ![bufo-wants-to-return-his-vacuum-that-he-bought-at-costco-four-years-ago-for-a-full-refund.png](all-the-bufo/bufo-wants-to-return-his-vacuum-that-he-bought-at-costco-four-years-ago-for-a-full-refund.png) |
 | bufo-wants-you-to-buy-his-crypto.gif | ![bufo-wants-you-to-buy-his-crypto.gif](all-the-bufo/bufo-wants-you-to-buy-his-crypto.gif) |
 | bufo-wants-you.png | ![bufo-wants-you.png](all-the-bufo/bufo-wants-you.png) |
+| bufo-war-machine.png | ![bufo-war-machine.png](all-the-bufo/bufo-war-machine.png) |
 | bufo-wards-off-the-evil-spirits.gif | ![bufo-wards-off-the-evil-spirits.gif](all-the-bufo/bufo-wards-off-the-evil-spirits.gif) |
 | bufo-warhol.png | ![bufo-warhol.png](all-the-bufo/bufo-warhol.png) |
 | bufo-was-eavesdropping-and-got-offended-by-your-convo-but-now-has-to-pretend-he-didnt-hear-you.png | ![bufo-was-eavesdropping-and-got-offended-by-your-convo-but-now-has-to-pretend-he-didnt-hear-you.png](all-the-bufo/bufo-was-eavesdropping-and-got-offended-by-your-convo-but-now-has-to-pretend-he-didnt-hear-you.png) |
